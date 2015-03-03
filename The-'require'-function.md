@@ -1,1 +1,1 @@
-The 'require' function
+Documentation / Auto-loading / The 'require' function
