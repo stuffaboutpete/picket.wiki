@@ -2,7 +2,7 @@
 * [[Contributing]]
 * [[Road map]]
 
-**Documentation:**
+**[[Documentation]]:**
 
 * [[Classes]]
   * [[Inheritance]]
@@ -23,7 +23,7 @@
 * [[Mocking]]
 * [[Library compiling]]
 
-**Tutorials:**
+**[[Tutorials]]:**
 
 * [[Object-orientation]]
   * [[1. Something]]
