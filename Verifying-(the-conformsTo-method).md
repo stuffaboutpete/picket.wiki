@@ -1,0 +1,1 @@
+Documentation / Interfaces / Verifying (the conformsTo method)
