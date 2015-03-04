@@ -26,11 +26,22 @@ define(
 });
 ```
 
-In this example, we have created one global object, `MyNamespace` and within that, we have declared a class named SomeClass.
+In this example, we have created one global object, `MyNamespace` and within that, we have declared a class named `SomeClass`.
+
+> *Always try to make a library or project under a single namespace which clearly identifies the project. This reduces the likelihood of class name clashes with other projects.*
+
+## Instantiating namespaced classes
+
+In order to create an instance of a namespaced class, use the same dot notation whilst using the `new` keyword.
+
+```javascript
+var someObject = new MyNamespace.SomeClass();
+console.log(someObject instanceof MyNamespace.SomeClass); // true
+```
 
 ## Under the covers
 
-If you were to run this class declaration in a browser and inspect the results, you would see that one entry has indeed been made in the global `window` object and within that, there is a single function named SomeClass.
+If you were to run this class declaration in a browser and inspect the results, you would see that one entry, a JavaScript object, has indeed been made in the global `window` object and within that, there is a single function named `SomeClass`.
 
 ## Nesting namespaces
 
@@ -52,5 +63,3 @@ Nested classes can be instantiated using the same dot notation:
 var myEndpoint = new MyNamespace.Application.Controller.Api.SimpleEndpoint();
 console.log(myEndpoint instanceof MyNamespace.Application.Controller.Api.SimpleEndpoint); // true
 ```
-
-> *Always try to make a library or project under a single namespace which clearly identifies the project. This reduces the likelihood of class name clashes with other projects.*
