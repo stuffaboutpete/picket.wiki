@@ -19,9 +19,9 @@
 * [[Constants]]
 * [[Auto-loading]]
   * [[The 'require' function]]
+  * [[Compiling]]
 * [[The reflection API]]
 * [[Mocking]]
-* [[Library compiling]]
 
 **[[Tutorials]]:**
 
