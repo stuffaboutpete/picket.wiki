@@ -84,6 +84,8 @@ define(
 
 For specific details on each member type, see the documentation for [[Properties]], [[Methods]], [[Events]] and [[Constants]].
 
+## Further information
+
 For more information on declaring classes, see the documentation for the following sections:
 
 * [[Namespacing]]
