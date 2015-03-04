@@ -32,7 +32,7 @@ MyClass = function(){};
 window.MyClass = function(){};
 ```
 
-> You won't want to create all your classes in the global object and there is a simple way around this. See [[Namespacing]].
+> *You won't want to create all your classes in the global object and there is a simple way around this. See [[Namespacing]].*
 
 ## Members
 
@@ -80,7 +80,7 @@ define(
 });
 ```
 
-> As we are providing a valid JavaScript literal object to the define function, remember to put a comma between each member.
+> *As we are providing a valid JavaScript literal object to the define function, remember to put a comma between each member.*
 
 For specific details on each member type, see the documentation for [[Properties]], [[Methods]], [[Events]] and [[Constants]].
 
