@@ -22,7 +22,7 @@ console.log(myClassInstance instanceof MyClass); // true
 
 ## Under the covers
 
-If you were to run the above class declaration in your browser, and use a developer toolkit to inspect what was going on, you will see that a new function has been created, named MyClass, in the global object (`window`, in the case of web browsers).
+If you were to run the above class declaration in your browser, and use a developer toolkit to inspect what was going on, you would see that a new function has been created, named MyClass, in the global object (`window`, in the case of web browsers).
 
 This class, as it has no functionality so far, is the same as the following vanilla JavaScript snippet; it creates a function in the global namespace which can be instantiated using the `new` keyword.
 
