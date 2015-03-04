@@ -6,7 +6,7 @@
 
 * [[Classes]]
   * [[Namespacing]]
-  * [[Constructor]]
+  * [[Constructors]]
   * [[Inheritance]]
   * [[Abstract classes]]
 * [[Interfaces]]
