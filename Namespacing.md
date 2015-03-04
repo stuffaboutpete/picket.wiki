@@ -46,4 +46,11 @@ define(
 });
 ```
 
+Nested classes can be instantiated using the same dot notation:
+
+```javascript
+var myEndpoint = new MyNamespace.Application.Controller.Api.SimpleEndpoint();
+console.log(myEndpoint instanceof MyNamespace.Application.Controller.Api.SimpleEndpoint); // true
+```
+
 > *Always try to make a library or project under a single namespace which clearly identifies the project. This reduces the likelihood of class name clashes with other projects.*
