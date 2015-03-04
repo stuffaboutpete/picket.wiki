@@ -20,6 +20,8 @@ var myClassInstance = new MyClass();
 console.log(myClassInstance instanceof MyClass); // true
 ```
 
+> *By convention, class names should begin with a capital letter and be PascalCased. Class instances, or indeed any variable, should begin with a lower-case letter and be camelCased.*
+
 ## Under the covers
 
 If you were to run the above class declaration in your browser, and use a developer toolkit to inspect what was going on, you would see that a new function has been created, named MyClass, in the global object (`window`, in the case of web browsers).
