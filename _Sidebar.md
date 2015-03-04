@@ -5,6 +5,7 @@
 **[[Documentation]]:**
 
 * [[Classes]]
+  * [[Namespacing]]
   * [[Inheritance]]
   * [[Abstract classes]]
 * [[Interfaces]]
