@@ -187,7 +187,7 @@ myChild.privateMethod(); // ERROR
 
 A child class can specify a member with the same name as a parent member. When this occurs, any instances of the child class will invoke the child implementation. Instances of the parent class would invoke the parent implementation.
 
- ```javascript
+```javascript
 define(
 
 'class MyParent',
