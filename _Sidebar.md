@@ -10,7 +10,6 @@
   * [[Inheritance]]
   * [[Abstract classes]]
 * [[Interfaces]]
-  * [[Verifying (the conformsTo method)]]
 * [[Properties]]
 * [[Methods]]
   * [[Overloading]]
