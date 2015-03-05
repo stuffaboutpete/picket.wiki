@@ -1,6 +1,6 @@
 A class's properties are what hold its 'state'. This essentially means they hold the difference between two or more instances of the same class. For example, all `Person`s have properties such as name, age and height which describes the differences between them. Methods can also change the way they work based on the current property values of the object.
 
-> *Think of properties as adjectives and methods are verbs.*
+> *Think of properties as adjectives and methods as verbs.*
 
 ```javascript
 define(
