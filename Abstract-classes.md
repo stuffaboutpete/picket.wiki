@@ -62,7 +62,7 @@ If this child class had not implemented the abstract method of its parent, insta
 
 Any implementation of an abstract method must match the abstract signature exactly, *except* the keyword `abstract` which should be removed. If the signature differs in either access modifier, name, argument types or return type, it is not considered an implementation of the abstract method. Instantiating a class which declares this method incorrectly will result in an error.
 
-## Implicit child class
+## Implicit child classes
 
 A class which extends an implicitly abstract class *can* leave out the implementation of the parent's abstract methods. In this case, the child class is also considered to be implicitly abstract; an ancestor of the child would have to implement the abstract method before it could be instantiated.
 
