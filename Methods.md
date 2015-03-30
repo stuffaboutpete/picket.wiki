@@ -14,6 +14,20 @@ define(
 });
 ```
 
+## Signature format
+
+Picket will recognise a method from its signature if it matches the following format:
+
+```
+'accessModifier name (comma, separated, argument, types) -> returnType'
+```
+
+The access modifier must be one of `public`, `private` or `protected`. There is more on this below.
+
+The name is simply an identifier used to call the method later.
+
+The argument types, as described below, define what kind of variables can be passed into the method, whilst the return type describes what kind of variable can be passed back out again.
+
 ## Calling methods
 
 Methods are called in the same way as native JavaScript methods, simpy refering to them by the name specified in the method signature:
@@ -25,7 +39,7 @@ myObject.doSomething();
 
 ## Passing arguments
 
-If a method specifies one or more argument types in its signature (more on this below), they can be provided, again, as you would with native JavaScript objects:
+If a method specifies one or more argument types in its signature, they can be provided, again, as you would with native JavaScript objects:
 
 ```javascript
 define(
@@ -74,7 +88,7 @@ console.log(myString); // A string
 
 You may have noticed in the examples above mentions of `string`s, `number`s and `undefined`s in the method signatures. These are type hints and declare strict rules about what type of variables can be passed into and out of a method.
 
-There are two types of hint in method signatures; argument type hints and return type hints. Argument types appear as a comma-separated list inside the parentheses and match the number of arguments the method is expected to accept. There is only one return type and it appears after the right arrow (->). This specifies what type of variable can be after the `return` keyword within the method function.
+There are two types of hint in method signatures; argument type hints and return type hints. Argument types appear as a comma-separated list inside the parentheses and match the number of arguments the method is expected to accept. There is only one return type and it appears after the right arrow, `->`. This specifies what type of variable can be after the `return` keyword within the method function.
 
 There are a number of types that can be hinted at and more information can be found [here](Type hinting).
 
@@ -84,10 +98,10 @@ define(
 'class MyClass',
 {
 
-    'public swapNumberForString (number, array) -> string': function(numberArg, arrayArg)
+    'public swapNumberForString (number) -> string': function(numberArg)
     {
-        // This method accepts a number and
-        // an array and returns a string...
+        // This method accepts a number
+        // and returns a string...
         return 'A string';
     }
     
@@ -102,20 +116,6 @@ An argument type error will be triggered from the example below.
 var myObject = new MyClass();
 myObject.swapNumberForString('string'); // ERROR - Method expects a number
 ```
-
-## Signature format
-
-Picket will recognise a method from its signature if it matches the following format:
-
-```
-'accessModifier name (comma, separated, argument, types) -> returnType'
-```
-
-The access modifier must be one of `public`, `private` or `protected`. There is more on this below.
-
-The name is simply an identifier used to call the method later.
-
-The argument types, as described above, define what kind of variables can be passed into the method, whilst the return type describes what kind of variable can be passed back out again.
 
 ## Access modifiers
 
