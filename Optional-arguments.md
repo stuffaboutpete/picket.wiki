@@ -28,7 +28,7 @@ new MyClass(4); // 4
 
 ### The value of an optional argument
 
-When an argument is explicitly optional, the method implementation can be confident that its value is *either* of the type specified in the signature, *or* `null`. On first consideration, this may seem to negate the purpose of type-safety but knowing that the argument is one of two types greatly simplifies any code that verifies what argument it is dealing with; a simple null-check is all that is required.
+When an argument is explicitly optional, the method implementation can be confident that its value is *either* the type specified in the signature, *or* `null`. On first consideration, this may seem to negate the purpose of type-safety but knowing that the argument is one of two types greatly simplifies any code that verifies what argument it is dealing with; a simple null-check is all that is required.
 
 ```javascript
 define(
