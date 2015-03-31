@@ -1,4 +1,4 @@
-On occasion, you may need to create a native JavaScript function inside one of your methods such as when providing a callback to a third-party library. This function is nt considered a member of the class and as such can produce some issues.
+On occasion, you may need to create a native JavaScript function inside one of your methods such as when providing a callback to a third-party library. This function is not considered a member of the class and as such can produce some issues.
 
 ```javascript
 'class MyClass',
