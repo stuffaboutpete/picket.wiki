@@ -16,7 +16,7 @@
   * [[Optional arguments]]
   * [[Abstract methods]]
   * [[Static methods]]
-  * [[Proxying]]
+  * [[Proxying|Method proxying]]
 * [[Events]]
 * [[Constants]]
 * [[Auto-loading]]
