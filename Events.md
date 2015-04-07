@@ -64,7 +64,7 @@ In this example, the `Model` class defines a `change` event which it triggers wh
 
 Each event defines a list of arguments which will be provided to any bound methods when it is triggered. When a bind is registered, Picket will ensure that the method to be called matches the argument signature of the event being bound to. If the signatures do not match, a fatal error will be raised.
 
-> *An event's argument list may be empty, as in the example above.*
+> *Although an argument list must be defined, it may be empty, as in the example above.*
 
 When a class triggers one of its events, it is expected to provide arguments which match the event's argument signature. Failure to provide suitable arguments will also trigger a fatal error. This means that events guarantee type-safety both at the bind and the trigger stage.
 
