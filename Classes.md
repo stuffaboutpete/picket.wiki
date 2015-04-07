@@ -77,7 +77,7 @@ define(
     
     // Constants are declared
     // with the keyword 'constant'
-    'public constant PI (number)': 3.14
+    'public constant TAU (number)': 6.28
 
 });
 ```
