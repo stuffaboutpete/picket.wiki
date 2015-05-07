@@ -19,6 +19,7 @@
   * [[Proxying|Method proxying]]
 * [[Events]]
 * [[Constants]]
+* [[Type hinting]]
 * [[Auto-loading]]
   * [[The 'require' function]]
   * [[Compiling]]
