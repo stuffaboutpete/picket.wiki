@@ -6,7 +6,7 @@ define(
 'class MyClass',
 {
     
-    'public construct () -> undefined': function()
+    'public construct ()': function()
     {
         alert('Constructing!');
     }
@@ -30,7 +30,7 @@ define(
 'class MyClass',
 {
     
-    'public construct (string, number) -> undefined': function(stringVar, numberVar)
+    'public construct (string, number)': function(stringVar, numberVar)
     {
         // ...
     }
@@ -58,12 +58,12 @@ define(
 'class Person',
 {
     
-    'public construct (string, string) -> undefined': function(firstName, secondName)
+    'public construct (string, string)': function(firstName, secondName)
     {
         // ...
     },
     
-    'public construct (string) -> undefined': function(fullName)
+    'public construct (string)': function(fullName)
     {
         // ...
     }
