@@ -28,6 +28,16 @@ The name is simply an identifier used to call the method later.
 
 The argument types, as described below, define what kind of variables can be passed into the method, whilst the return type describes what kind of variable can be passed back out again.
 
+### Implied `undefined` return type
+
+A method can omit the return type and the proceeding arrow (`->`) to imply that the return type is `undefined`.
+
+```javascript
+'public myMethod ()': function(){}
+```
+
+In order for Picket to distinguish between methods with an implied return type and properties (as their signatures are very similar), implied return types can only be specified when a function body is supplied. This means that you cannot use an implicit return type inside an [interface](Interfaces) or as part of an [abstract member](Abstract classes).
+
 ## Calling methods
 
 Methods are called in the same way as native JavaScript methods, simpy refering to them by the name specified in the method signature:
