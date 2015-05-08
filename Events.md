@@ -10,10 +10,10 @@ define(
     
     'private myProperty (string)': null,
     
-    'public setProperty (string) -> undefined': function(value)
+    'public setProperty (string)': function(value)
     {
         this.myProperty(value);
-        this.trigger('change', []);
+        this.trigger('change');
     }
     
 });
@@ -27,12 +27,12 @@ define(
     
     'public numberOfChanges (number)': 0,
     
-    'public setup (Model) -> undefined': function(model)
+    'public setup (Model)': function(model)
     {
         model.bind('change', 'handleModelChange');
     },
     
-    'private handleModelChange () -> undefined': function()
+    'private handleModelChange ()': function()
     {
         this.numberOfChanges('++');
     }
@@ -79,10 +79,10 @@ define(
     
     'private myProperty (string)': null,
     
-    'public setProperty (string) -> undefined': function(value)
+    'public setProperty (string)': function(value)
     {
         this.myProperty(value);
-        this.trigger('change', [value, this]);
+        this.trigger('change', value, this);
     }
     
 });
@@ -96,12 +96,12 @@ define(
     
     'public valueHistory ([string])': [],
     
-    'public setup (Model) -> undefined': function(model)
+    'public setup (Model)': function(model)
     {
         model.bind('change', 'handleModelChange');
     },
     
-    'private handleModelChange (string, Model) -> undefined': function(value, model)
+    'private handleModelChange (string, Model)': function(value, model)
     {
         this.valueHistory('push', value);
     }
