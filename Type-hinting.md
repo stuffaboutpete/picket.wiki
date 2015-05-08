@@ -1,4 +1,4 @@
-Picket is founded on the basis of specify the types of certain variables. This means that your classes and interfaces can define rules for what is considered a valid value when information is passed between different areas of code.
+Picket is heavily reliant on the idea of type-hinting. It means that your classes and interfaces can define rules for what is considered a valid value when information is passed between different areas of code.
 
 For example, a class property must specify a type. Then, when any value is assigned to that property, it must pass a test to ensure that it matches the type. Alternatively, a method may specify any number of input types and a single output type. Picket will ensure that all arguments passed to the method adhere to the corresponding type and that the value the method returns adheres to the return type.
 
