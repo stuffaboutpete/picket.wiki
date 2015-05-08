@@ -1,6 +1,6 @@
 ## Declaring and instantiating
 
-A class is defined as a name and any number of properties, methods, events and constants. Specifically, a class can be declared by passing `class SomeName` and an object to the global `define` function.
+A class is defined as a name and any number of properties, methods, events and constants. Specifically, a class can be declared by passing `class SomeName` and an object literal to the global `define` function.
 
 ```javascript
 define(
