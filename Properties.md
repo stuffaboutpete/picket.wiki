@@ -30,7 +30,7 @@ lucy.height(172);
 
 ## Setting and getting values
 
-Setting and getting values in Picket is done by calling a simple method of the same name as the property. The method takes either one or zero arguments depending on whether the value is being set or retrieved; to set the value of a property, provide a value, to get the value of a property, provide no value.
+Setting and getting values in Picket is done by calling a simple function of the same name as the property. The function takes either one or zero arguments depending on whether the value is being set or retrieved; to set the value of a property, provide a value, to get the value of a property, provide no value.
 
 ```javascript
 var pete = new Person();
