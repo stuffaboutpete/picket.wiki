@@ -80,7 +80,7 @@ This start class *must* have at least one constructor which can be run with no a
 
 When a class inherits from a parent, Picket will infer the parent class to be a dependency of the child. If it is not specifically specified as a dependency elsewhere, Picket will still load the parent class upon loading the child class.
 
-> *Currently, implementing an interface does not result in an implicit dependency relationship. If a class implements an interface, it should explicitly require the interface. This is likely to rectified in the near future.*
+The same applies when a class implements an interface; the interface will be loaded without having to be specified as a dependency.
 
 ## Further information
 
