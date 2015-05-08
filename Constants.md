@@ -45,7 +45,7 @@ define(
     'public constant GREEN (number)': undefined,
     'public constant BLUE (number)': undefined,
     
-    'public construct (number) -> undefined': function(value)
+    'public construct (number)': function(value)
     {
         if (value != Color.RED() && value != Color.GREEN() && value != Color.BLUE()) {
             throw new Error('Color must be either Color.RED(), Color.GREEN() or Color.BLUE()');
