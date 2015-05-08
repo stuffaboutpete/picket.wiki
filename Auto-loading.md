@@ -86,5 +86,5 @@ The same applies when a class implements an interface; the interface will be loa
 
 The following two articles are related to autoloading:
 
-* [[The 'require' function]]
+* [[The require function]]
 * [[Compiling]]
