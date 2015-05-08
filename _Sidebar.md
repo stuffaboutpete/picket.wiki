@@ -19,6 +19,3 @@
 * [[Constants]]
 * [[Type hinting]]
 * [[Auto-loading]]
-  * [[The require function]]
-* [[The reflection API]]
-  * [[Mocking]]
