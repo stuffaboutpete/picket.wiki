@@ -1,6 +1,5 @@
 * [[Home]]
 * [[Contributing]]
-* [[Road map]]
 
 **[[Documentation]]:**
 
