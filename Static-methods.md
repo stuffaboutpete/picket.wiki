@@ -53,7 +53,7 @@ MyClass.callOtherMethod(); // A string
 new MyClass().callStaticMethod(); // A string
 ```
 
-## Understanding 'this'
+## Understanding `this`
 
 Within a static method, `this` refers to the current class, as opposed to a class instance. This means a static method which calls another can either refer to it by class name or by `this`.
 
