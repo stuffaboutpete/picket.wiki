@@ -19,7 +19,7 @@
 * [[Constants]]
 * [[Type hinting]]
 * [[Auto-loading]]
-  * [[The 'require' function]]
+  * [[The require function]]
   * [[Compiling]]
 * [[The reflection API]]
 * [[Mocking]]
