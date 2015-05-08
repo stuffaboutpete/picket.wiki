@@ -4,7 +4,7 @@ On occasion, you may need to create a native JavaScript function inside one of y
 'class MyClass',
 {
     
-    'public setupButton () -> undefined': function()
+    'public setupButton ()': function()
     {
         $('button#my-button').on('click', function(){
             var message = this.getMessage(); // ERROR
@@ -34,7 +34,7 @@ Both of these issues can be overcome by 'proxying' the function. When this is do
 'class MyClass',
 {
     
-    'public setupButton () -> undefined': function()
+    'public setupButton ()': function()
     {
         $('button#my-button').on('click', this.proxyMethod(function(){
             var message = this.getMessage();
