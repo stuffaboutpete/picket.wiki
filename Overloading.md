@@ -6,12 +6,12 @@ define(
 'class PointOnGraph',
 {
     
-    'public construct (number, number) -> undefined': function(xCoordinate, yCoordinate)
+    'public construct (number, number)': function(xCoordinate, yCoordinate)
     {
         // Save co-ordinates
     },
     
-    'public construct (Angle, number) -> undefined': function(angle, distanceFromCenter)
+    'public construct (Angle, number)': function(angle, distanceFromCenter)
     {
         // Convert to co-ordinates and save
     }
@@ -39,14 +39,14 @@ define(
 'class MyClass',
 {
     
-    'public construct () -> undefined': function()
+    'public construct ()': function()
     {
         // Provide a default value to the
         // other constructor to do the real work
         this.construct(4);
     },
     
-    'public construct (number) -> undefined': function(myNumber)
+    'public construct (number)': function(myNumber)
     {
         // Do something with our number
         console.log(myNumber);
@@ -62,6 +62,6 @@ new MyClass(5); // 5
 
 ## Similar features
 
-Note that the effect above of specifying a default value can be produced more simply by using [[argument defaults|Argument defaults]]. However overloading allows more complex setups, for example when the default value is a class that needs to be instantiated or when some logic needs to be applied to determine the default.
+Note that the effect above of specifying a default value can be produced more simply by using a [[default value|Optional arguments]]. However overloading allows more complex setups, for example when the default value is a class that needs to be instantiated or when some logic needs to be applied to determine the default.
 
 Similarly, [[multi-typed arguments|Multi-typed Arguments]] can produce the same effect as method overloading. When combined, all of these styles can produce elegant, expressive code and it is up to you to determine which is the most suitable approach.
