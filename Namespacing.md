@@ -5,7 +5,8 @@ A simple class declaration like the following will create an object in the globa
 ```javascript
 define(
 
-'class MyClass', {
+'class MyClass',
+{
     
     // ... class members
     
@@ -19,7 +20,8 @@ It is best practise, generally speaking, to avoid creating global variables wher
 ```javascript
 define(
 
-'class MyNamespace.SomeClass', {
+'class MyNamespace.SomeClass',
+{
     
     // ... class members
     
@@ -50,7 +52,8 @@ There is no limit to how many levels of nesting can be performed. Simply add dot
 ```javascript
 define(
 
-'class MyNamespace.Application.Controller.Api.SimpleEndpoint', {
+'class MyNamespace.Application.Controller.Api.SimpleEndpoint',
+{
     
     // ... class members
     
