@@ -1,1 +1,1 @@
-**Picket.js** | [[Home]] | [[Documentation]] | [[Tutorials]]
+**Picket.js** | [[Home]] | [[Contributing]] | [[Tutorials]]
