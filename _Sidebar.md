@@ -21,11 +21,4 @@
 * [[Auto-loading]]
   * [[The require function]]
 * [[The reflection API]]
-* [[Mocking]]
-
-**[[Tutorials]]:**
-
-* [[Object-orientation]]
-  * [[1. Something]]
-* [[Language syntax]]
-  * [[1. Something]]
+  * [[Mocking]]
