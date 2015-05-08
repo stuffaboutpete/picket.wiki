@@ -57,7 +57,7 @@ define(
 'class MyClass',
 {
 
-    'public doSomething (number, string) -> undefined': function(numberArg, stringArg)
+    'public doSomething (number, string)': function(numberArg, stringArg)
     {
         // Do something!
     }
@@ -133,8 +133,6 @@ As with all class members in Picket, `public`, `private` and `protected` access 
 
 Simply put, public methods can be called by any code, private methods can only be called by code within the same class and protected methods can be called by any class related to the method by inheritance.
 
-More information on access modifiers can be found [here](Access modifiers).
-
 ```javascript
 define(
 
@@ -156,7 +154,7 @@ define(
         return 'Private method';
     },
     
-    'public construct () -> undefined': function()
+    'public construct ()': function()
     {
         this.publicMethod(); // Public method
         this.protectedMethod(); // Protected method
@@ -172,7 +170,7 @@ define(
 'class MyChild extends MyParent',
 {
 
-   'public accessMethods () -> undefined': function()
+   'public accessMethods ()': function()
     {
         this.publicMethod(); // Public method
         this.protectedMethod(); // Protected method
@@ -195,6 +193,5 @@ For more information on methods, see the following articles:
 
 * [[Overloading]]
 * [[Optional arguments]]
-* [[Abstract methods]]
 * [[Static methods]]
 * [[Method proxying]]
