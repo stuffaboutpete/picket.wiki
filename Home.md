@@ -1,9 +1,3 @@
-Here you will find articles on each of Picket's features and the various syntax for each.
+Welcome to the wiki for Picket. If you're looking to get started, the [[Documentation]] is the way to go, or if you might be interested in getting involved, start by reading the [[Contributing]] page.
 
-## Tutorials
-
-Please note that a tutorial series is in the making and will be available soon. This will be the simplest way to learn Picket. For now, these documentation articles serve as the best way to learn, although you will need some knowledge of object-orientated programming.
-
-## Contributing
-
-Like everything else, if you find any issues with the documentation, please let me know. Currently, the best way to do that is by creating a GitHub issue.
+All of this content is mirrored at [picketjs.com](http://picketjs.com).
