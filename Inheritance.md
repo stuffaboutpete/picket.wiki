@@ -32,7 +32,7 @@ console.log(myChild instanceof MyParent); // true
 
 ## Utilising parent members
 
-A child class will automatically inherit *some* behaviour from its parent. Specifically, it will inherit behaviour marked as public or protected (see access modifiers section). In the example below, the parent method and property are both available as though they were defined on the child. The method and property defined on the child however, will only be available to instances of the child class.
+A child class will automatically inherit *some* behaviour from its parent. Specifically, it will inherit behaviour marked as `public` or `protected` (see access modifiers section). In the example below, the parent method and property are both available as though they were defined on the child. The method and property defined on the child however, will only be available to instances of the child class.
 
 ```javascript
 define(
@@ -80,7 +80,7 @@ console.log(myChild.childProperty()); // ERROR
 console.log(myChild.sayHiFromChild()); // ERROR
 ```
 
-## Understanding 'this'
+## Understanding `this`
 
 Within a class, `this` refers to the current instance of the class. When using inheritance, the meaning of `this` does not change; it still refers to the class instance, however the instance is now considered to have all the behaviour of its parent class and any other ancestor class. Therefore, when using inheritance, `this` can be used to invoke code in a parent class.
 
@@ -135,22 +135,22 @@ define(
 'class MyParent',
 {
     
-    'public publicMethod () -> undefined': function()
+    'public publicMethod ()': function()
     {
         // ...
     },
     
-    'protected protectedMethod () -> undefined': function()
+    'protected protectedMethod ()': function()
     {
         // ...
     },
     
-    'private privateMethod () -> undefined': function()
+    'private privateMethod ()': function()
     {
         // ...
     },
     
-    'public construct () -> undefined': function()
+    'public construct ()': function()
     {
         this.publicMethod(); // No problem
         this.protectedMethod(); // No problem
@@ -166,7 +166,7 @@ define(
 'class MyChild extends MyParent',
 {
     
-    'public callMethods () -> undefined': function()
+    'public callMethods ()': function()
     {
         this.publicMethod(); // No problem
         this.protectedMethod(); // No problem
@@ -231,7 +231,7 @@ define(
 'class MyParent',
 {
     
-    'public construct () -> undefined': function()
+    'public construct ()': function()
     {
         console.log('Constructing Parent');
     }
@@ -245,7 +245,7 @@ define(
 'class MyChild extends MyParent',
 {
     
-    'public construct () -> undefined': function()
+    'public construct ()': function()
     {
         parent.construct();
         console.log('Constructing Child');
