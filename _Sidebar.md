@@ -20,7 +20,6 @@
 * [[Type hinting]]
 * [[Auto-loading]]
   * [[The require function]]
-  * [[Compiling]]
 * [[The reflection API]]
 * [[Mocking]]
 
