@@ -13,7 +13,6 @@
 * [[Methods]]
   * [[Overloading]]
   * [[Optional arguments]]
-  * [[Abstract methods]]
   * [[Static methods]]
   * [[Proxying|Method proxying]]
 * [[Events]]
