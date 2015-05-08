@@ -187,4 +187,4 @@ For more information on methods, see the following articles:
 * [[Optional arguments]]
 * [[Abstract methods]]
 * [[Static methods]]
-* [[Proxying]]
+* [[Method proxying]]
