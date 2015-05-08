@@ -31,7 +31,7 @@ define(
     
     'abstract protected getString () -> string': undefined,
     
-    'public shout () -> undefined': function()
+    'public shout ()': function()
     {
         console.log(this.getString().toUpperCase());
     }
@@ -72,7 +72,7 @@ define(
 'class MyParent',
 {
     
-    'abstract public doSomething () -> undefined': undefined
+    'abstract public doSomething ()': undefined
     
 });
 ```
@@ -94,7 +94,7 @@ define(
 'class MyGrandChild extends MyChild',
 {
     
-    'public doSomething () -> undefined': function()
+    'public doSomething ()': function()
     {
         // ...
     }
