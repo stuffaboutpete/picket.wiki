@@ -10,7 +10,7 @@ define(
 'class MyClass',
 {
     
-    'public construct (number?) -> undefined': function(myNumber)
+    'public construct (number?)': function(myNumber)
     {
         // Here, we may or may not have a number
         console.log(myNumber);
@@ -36,7 +36,7 @@ define(
 'class FunctionCaller',
 {
     
-    'public callWithString (string, function?) -> undefined': function(string, functionToCall)
+    'public callWithString (string, function?)': function(string, functionToCall)
     {
 
         // We simply need to check for null
@@ -73,7 +73,7 @@ define(
 'class MyClass',
 {
     
-    'public construct (number = 10) -> undefined': function(myNumber)
+    'public construct (number = 10)': function(myNumber)
     {
         // Do something with the number
         console.log(myNumber);
@@ -99,11 +99,11 @@ define(
 'class MyClass',
 {
     
-    'public giveString (string = example) -> undefined': function(string){},
-    'public giveNumber (number = 10) -> undefined': function(number){},
-    'public giveBoolean (boolean = true) -> undefined': function(boolean){},
-    'public giveArray (array = []) -> undefined': function(array){},
-    'public giveObject (object = {}) -> undefined': function(object){}
+    'public giveString (string = example)': function(string){},
+    'public giveNumber (number = 10)': function(number){},
+    'public giveBoolean (boolean = true)': function(boolean){},
+    'public giveArray (array = [])': function(array){},
+    'public giveObject (object = {})': function(object){}
     
 });
 ```
@@ -122,7 +122,7 @@ define(
 'class MyClass',
 {
     
-    'public construct (string, number, string?, number?) -> undefined': function(str1, num1, str2, num2)
+    'public construct (string, number, string?, number?)': function(str1, num1, str2, num2)
     {
         // 
     }
